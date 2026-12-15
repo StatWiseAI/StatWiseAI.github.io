@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <meta name="description" content="Explore StatWiseAI's portfolio of AI, analytics, finance, and operations projects built to turn data into better decisions.">
+  <title>StatWiseAI — Data that moves decisions</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="StatWiseAI home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>StatWise<span class="brand-light">AI</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="https://github.com/StatWiseAI" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="nav-cta" href="#work">Explore projects <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Independent data &amp; AI studio</p>
+          <h1 id="hero-title">Data that moves<br><em>decisions forward.</em></h1>
+          <p class="hero-intro">We turn complex signals into clear, useful tools — from predictive intelligence and decision systems to dashboards built for the real world.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore the portfolio <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="https://github.com/StatWiseAI" target="_blank" rel="noreferrer">Visit our GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-rule"></span><span>Applied intelligence. Thoughtful by design.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract data visualization">
+          <div class="art-topline"><span>DECISION SYSTEMS</span><span>01 — 04</span></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="axis axis-x"></div><div class="axis axis-y"></div>
+          <div class="art-core"><span class="core-pulse"></span><strong>signal</strong><small>→ insight</small></div>
+          <div class="art-label label-one"><span class="label-dot lime"></span> Predict</div>
+          <div class="art-label label-two"><span class="label-dot coral"></span> Explain</div>
+          <div class="art-label label-three"><span class="label-dot blue"></span> Decide</div>
+          <div class="art-footer"><span>FROM DATA</span><span class="footer-arrow">↗</span><span>TO IMPACT</span></div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Portfolio overview">
+        <div class="proof-intro">A growing body of<br>applied work.</div>
+        <div class="proof-stat"><strong id="project-count">19</strong><span>projects<br>across disciplines</span></div>
+        <div class="proof-stat"><strong>04</strong><span>areas of<br>exploration</span></div>
+        <div class="proof-caption">Every project starts with a question<br>worth answering.</div>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">The portfolio <span class="eyebrow-line"></span></p>
+            <h2 id="work-title">Selected <em>work.</em></h2>
+          </div>
+          <p class="section-description">Explore the projects shaping better decisions across markets, businesses, and systems.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-list" role="group" aria-label="Filter projects by area">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span class="filter-count" data-count="all">19</span></button>
+            <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI &amp; decisioning <span class="filter-count" data-count="ai"></span></button>
+            <button class="filter-button" type="button" data-filter="analytics" aria-pressed="false">Analytics <span class="filter-count" data-count="analytics"></span></button>
+            <button class="filter-button" type="button" data-filter="markets" aria-pressed="false">Markets &amp; finance <span class="filter-count" data-count="markets"></span></button>
+            <button class="filter-button" type="button" data-filter="operations" aria-pressed="false">Operations &amp; climate <span class="filter-count" data-count="operations"></span></button>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Search projects</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"></circle><path d="m13 13 4 4"></path></svg>
+            <input id="project-search" type="search" placeholder="Find a project" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+        </div>
+
+        <p class="results-line" id="results-line" aria-live="polite">Showing all projects</p>
+        <div class="project-grid" id="project-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon">⌕</span>
+          <h3>No matching projects</h3>
+          <p>Try a different search or choose another area.</p>
+          <button class="text-link reset-button" id="reset-search" type="button">Clear filters <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#home" aria-label="StatWiseAI home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>StatWise<span class="brand-light">AI</span></span>
+      </a>
+      <p>Building clarity from complexity.</p>
+      <a class="footer-link" href="https://github.com/StatWiseAI" target="_blank" rel="noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+      <span class="copyright">© <span id="year">2026</span> StatWiseAI</span>
+    </footer>
+  </div>
+</body>
+</html>
